@@ -12,7 +12,7 @@ hide:
   </div>
 </div>
 
-## 两个专题
+## 三个专题
 
 <div class="pi-cards">
   <a class="pi-card" href="pi-agent/">
@@ -26,5 +26,11 @@ hide:
     <h3>CMU 课程笔记</h3>
     <p>CMU 课程的学习笔记。</p>
     <span class="pi-card__more">进入课程笔记 →</span>
+  </a>
+  <a class="pi-card" href="deepseek/">
+    <p class="pi-label">03 / 架构探索 · 1 篇</p>
+    <h3>DeepSeek 探索</h3>
+    <p>探索 DeepSeek 的 Agent 架构与工程实践，理解任务调度、上下文管理与自主协作的设计。</p>
+    <span class="pi-card__more">进入 DeepSeek 探索 →</span>
   </a>
 </div>

@@ -35,6 +35,12 @@
 
 课程笔记入口：[CMU 课程笔记](docs/cmu/index.md)。
 
+### DeepSeek 探索
+
+探索 DeepSeek 的 Agent 架构与工程实践。
+
+- [DeepSeek Super-agent：从单任务 Agent 到自主协作系统](docs/deepseek/deepseek-super-agent.md)
+
 ## 站点实现
 
 站点使用 **MkDocs + Material for MkDocs** 构建，以 Markdown 编写笔记，支持全文搜索、代码高亮和 Mermaid 流程图，并通过 GitHub Actions 部署到 GitHub Pages。
@@ -45,6 +51,7 @@
 │   ├── index.md            # 站点首页
 │   ├── pi-agent/           # Pi Agent 源码拆解
 │   ├── cmu/                # CMU 课程笔记
+│   ├── deepseek/           # DeepSeek 探索
 │   ├── stylesheets/        # 自定义样式
 │   └── javascripts/        # Mermaid 初始化脚本
 ├── mkdocs.yml             # 站点配置与导航

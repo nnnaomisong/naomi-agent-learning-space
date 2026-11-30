@@ -1,5 +1,5 @@
 site_name: Naomi的Agent学习空间
-site_description: Naomi 的 Agent 学习笔记：Pi Agent 源码拆解与 CMU 课程笔记
+site_description: Naomi 的 Agent 学习笔记：Pi Agent 源码拆解、CMU 课程笔记与 DeepSeek 探索
 site_url: https://nnnaomisong.github.io/naomi-agent-learning-space/
 
 theme:
@@ -28,6 +28,7 @@ extra_css:
   - stylesheets/theme.css
 
 extra_javascript:
+  - javascripts/mermaid.min.js
   - path: javascripts/mermaid.js
     type: module
 
@@ -69,3 +70,6 @@ nav:
           - 工具调用: cmu/tool-use.md
           - 上下文管理: cmu/context-management.md
           - Memory and Skills: cmu/memory-and-skills.md
+  - DeepSeek 探索:
+      - deepseek/index.md
+      - DeepSeek Super-agent: deepseek/deepseek-super-agent.md

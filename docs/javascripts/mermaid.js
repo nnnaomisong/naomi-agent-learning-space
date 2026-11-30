@@ -1,4 +1,4 @@
-import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+const mermaid = globalThis.mermaid;
 
 function renderMermaidDiagrams() {
   mermaid.initialize({
@@ -12,6 +12,13 @@ function renderMermaidDiagrams() {
       secondaryColor: "#f7f2ec",
       tertiaryColor: "#f7f2ec",
     },
+  });
+
+  document.querySelectorAll("pre.mermaid > code").forEach((code) => {
+    const diagram = document.createElement("div");
+    diagram.className = "mermaid";
+    diagram.textContent = code.textContent;
+    code.parentElement.replaceWith(diagram);
   });
 
   mermaid.run({ querySelector: ".mermaid" }).catch((error) => {
