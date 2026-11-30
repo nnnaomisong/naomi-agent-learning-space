@@ -30,7 +30,7 @@ hide:
   <a class="pi-card" href="deepseek/">
     <p class="pi-label">03 / 架构探索 · 1 篇</p>
     <h3>DeepSeek 探索</h3>
-    <p>探索 DeepSeek 的 Agent 架构与工程实践，理解任务调度、上下文管理与自主协作的设计。</p>
+    <p>从 DeepSeek Super-agent 出发，了解 Router 与 Worker 如何分工，以及事件驱动、异步交互和长期运行的设计。</p>
     <span class="pi-card__more">进入 DeepSeek 探索 →</span>
   </a>
 </div>
