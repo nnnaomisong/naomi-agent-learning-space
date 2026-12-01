@@ -28,9 +28,9 @@ hide:
     <span class="pi-card__more">进入课程笔记 →</span>
   </a>
   <a class="pi-card" href="deepseek/">
-    <p class="pi-label">03 / 架构探索 · 1 篇</p>
+    <p class="pi-label">03 / 架构探索 · 2 篇</p>
     <h3>DeepSeek 探索</h3>
-    <p>从 DeepSeek Super-agent 出发，了解 Router 与 Worker 如何分工，以及事件驱动、异步交互和长期运行的设计。</p>
+    <p>从 DeepSeek Super-agent 的自主协作，读到 Cordis 对运行时组件更新的设计。</p>
     <span class="pi-card__more">进入 DeepSeek 探索 →</span>
   </a>
 </div>

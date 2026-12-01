@@ -73,3 +73,4 @@ nav:
   - DeepSeek 探索:
       - deepseek/index.md
       - DeepSeek Super-agent: deepseek/deepseek-super-agent.md
+      - Cordis: deepseek/cordis.md

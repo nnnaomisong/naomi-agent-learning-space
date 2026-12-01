@@ -21,4 +21,11 @@ title: DeepSeek 探索
       <span>理解 Router 与 Worker、事件驱动、异步交互和长期运行的系统设计。</span>
     </span>
   </a>
+  <a class="pi-chapter" href="cordis/">
+    <span class="pi-chapter__no">02</span>
+    <span class="pi-chapter__body">
+      <strong>DeepSeek Cordis：如何让 Agent 在运行中完成自我更新？</strong>
+      <span>理解可逆效应、反应式共效应和组件热更新。</span>
+    </span>
+  </a>
 </div>
